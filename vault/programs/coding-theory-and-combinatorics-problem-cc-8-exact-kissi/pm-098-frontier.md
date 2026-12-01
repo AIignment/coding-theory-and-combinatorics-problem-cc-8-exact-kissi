@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Exact Kissing Numbers in Hi
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/#step-pm-098-frontier"
@@ -29,6 +29,11 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/pm-098-formalize|Formalize Exact Kissing Numbers in Higher Dimensions in Lean 4]]
+
+### Unlocks
+
+- [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/frt_803a86ecb637|Push the frontier: Exact Kissing Numbers in Higher Dimensions]]
+- [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/frt_4052a24c100b|Push the frontier: Exact Kissing Numbers in Higher Dimensions]]
 
 <!-- agihome:end -->
 

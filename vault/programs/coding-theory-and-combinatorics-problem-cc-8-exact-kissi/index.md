@@ -27,6 +27,10 @@ For every integer n > 4, determine the exact kissing number tau_n: the maximum n
 
 - [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/pm-098-formalize|Formalize Exact Kissing Numbers in Higher Dimensions in Lean 4]] `verified` · w20
 - [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/pm-098-frontier|Map barriers, subcases & attack frontier for Exact Kissing Numbers in Higher Dimensions]] `verified` · w30
+- [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/frt_803a86ecb637|Push the frontier: Exact Kissing Numbers in Higher Dimensions]] `verified` · w60
+- [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/task_7bf1398e4e21616a|Derive equality distance counts and the design property in dimension eight]] `verified` · w10
+- [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/frt_4052a24c100b|Push the frontier: Exact Kissing Numbers in Higher Dimensions]] `verified` · w60
+- [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/task_236a9941ad5524f1|Certify a 196560-vector lower construction by binary code weights]] `verified` · w10
 
 <!-- agihome:end -->
 
