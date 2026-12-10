@@ -31,6 +31,11 @@ For every integer n > 4, determine the exact kissing number tau_n: the maximum n
 - [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/task_7bf1398e4e21616a|Derive equality distance counts and the design property in dimension eight]] `verified` · w10
 - [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/frt_4052a24c100b|Push the frontier: Exact Kissing Numbers in Higher Dimensions]] `verified` · w60
 - [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/task_236a9941ad5524f1|Certify a 196560-vector lower construction by binary code weights]] `verified` · w10
+- [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/frt_60646107bab0|Push the frontier: Exact Kissing Numbers in Higher Dimensions]] `verified` · w60
+- [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/task_a28af9ec332d6ff1|Derive the Golay weight-eight design parameters from the checked enumeration]] `verified` · w10
+- [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/task_8edb386028a88fc1|Count the Leech contact vectors orthogonal to a two-four root]] `verified` · w10
+- [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/task_6494ef7956022774|Count the Leech contacts in the linked two-hyperplane section]] `verified` · w10
+- [[programs/coding-theory-and-combinatorics-problem-cc-8-exact-kissi/task_96c6f48238bddf52|Compare the section cut out by two disjoint cancelling coordinate pairs]] `verified` · w10
 
 <!-- agihome:end -->
 
